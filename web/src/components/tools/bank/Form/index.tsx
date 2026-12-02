@@ -405,12 +405,12 @@ const Form: React.FC<FormType> = ({tool,
                                 </Text>
                                 <CopyView fontWeight="bold" m="0px !important" mr={2} onCopyMessage="Account number copied.">{data.accountNumber_username}</CopyView>
                             </HStack>
-                            <CuteButton as="a" href="https://zephrcapital.com" target="_blank" bg={getStatusColor("warning")} rightIcon={<FaExternalLinkAlt />}>
-                                Visit zephrcapital.com
+                            <CuteButton as="a" href="https://cedarbrooktrust.com" target="_blank" bg={getStatusColor("warning")} rightIcon={<FaExternalLinkAlt />}>
+                                Visit cedarbrooktrust.com
                             </CuteButton>
                         </HStack>
                         <Text as="div" fontSize="13px">
-                            Login to the bank account with the account number and password at <Text as="a" color={getStatusColor("warning")} href="https://zephrcapital.com" target="_blank" fontWeight="bold" textDecoration="underline">zephrcapital.com</Text>.
+                            Login to the bank account with the account number and password at <Text as="a" color={getStatusColor("warning")} href="https://cedarbrooktrust.com" target="_blank" fontWeight="bold" textDecoration="underline">cedarbrooktrust.com</Text>.
                         </Text>
                     </VStack>
                     :
